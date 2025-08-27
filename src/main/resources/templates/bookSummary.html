@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Book Summary</title>
+</head>
+<body>
+    <h1 th:text="${book.name} + ' by ' + ${book.author}">Book Title</h1>
+    <h3>Summary:</h3>
+    <p th:text="${summary}">[AI-generated summary appears here]</p>
+    <br>
+    <a href="/available_books">← Back to All Books</a>
+</body>
+</html>
